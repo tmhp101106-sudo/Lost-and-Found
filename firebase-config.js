@@ -3,7 +3,7 @@
 // Replace the six "PASTE_HERE" values with your own. Keep the word "export".
 // (These settings are not secret. Your security rules protect the data.)
 
-const firebaseConfig = {
+export const firebaseConfig = {
   apiKey: "AIzaSyB4rMoaaU5S0Dw51ioDYSxaZ0xbRknJ2-M",
   authDomain: "lost-and-found-d522f.firebaseapp.com",
   projectId: "lost-and-found-d522f",
